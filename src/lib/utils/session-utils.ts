@@ -225,8 +225,8 @@ export function getUniformSet(
               LOS_ANGELES_TIME_ZONE,
             weekday: "short",
           }
-        ).format(date) === "Thu"
-        ? 3
+        ).format(date) === "Wed"
+        ? 2
         : new Intl.DateTimeFormat(
             "en-US",
             {
@@ -246,7 +246,7 @@ export function getUniformSet(
     ]
   }
 
-  if (day === 3) {
+  if (day === 2) {
     return [
       "/images/uniforms/thursday-shirt.png",
       "/images/uniforms/short-training.png",
