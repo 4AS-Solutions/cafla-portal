@@ -246,7 +246,7 @@ export function getUniformSet(
     ]
   }
 
-  if (day === 3) {
+  if (day === 2) {
     return [
       "/images/uniforms/thursday-shirt.png",
       "/images/uniforms/short-training.png",
